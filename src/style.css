@@ -1,0 +1,111 @@
+@import url("https://use.typekit.net/ubz3mte.css");
+@import url("https://use.typekit.net/ubz3mte.css");
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-amber-50: #fffbeb;
+  --color-amber-100: #fef3c6;
+  --color-amber-200: #fee685;
+  --color-amber-300: #ffd230;
+  --color-amber-400: #ffb900;
+  --color-amber-500: #fe9a00;
+  --color-amber-600: #e17100;
+  --color-amber-700: #bb4d00;
+  --color-amber-800: #973c00;
+  --color-amber-900: #7b3306;
+  --color-amber-950: #461901;
+  --font-garamond: "adobe-garamond-pro", serif;
+  --font-orpheus: "orpheuspro", serif;
+}
+
+.btn-outline {
+  color: #bb4d00;
+  transition: color 0.1s ease-in-out;
+}
+
+.btn-outline:hover {
+  background-color: transparent;
+  box-shadow: none;
+  color: black;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  -webkit-font-smoothing: antialiased;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  min-width: 320px;
+  min-height: 100vh;
+  flex-direction: column;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+section {
+  position: relative;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  color: white;
+}
+
+#section1 {
+  height: 100svh;
+}
+
+#section2,
+#section4 {
+  height: 100%;
+  width: 100%;
+}
+
+.swiper {
+  width: 100%;
+  height: 100%;
+}
+
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  background: #444;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 12px;
+}
+
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.fade-in-up {
+  animation: fade-in-up 0.5s ease;
+  animation-play-state: paused;
+}
+
+.animated {
+  animation-play-state: running;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
